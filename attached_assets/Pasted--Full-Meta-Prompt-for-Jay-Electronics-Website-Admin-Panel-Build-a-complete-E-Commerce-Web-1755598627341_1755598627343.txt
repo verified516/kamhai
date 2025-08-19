@@ -1,0 +1,114 @@
+# 🟦 Full Meta Prompt for Jay Electronics Website + Admin Panel
+
+Build a complete **E-Commerce Website with Admin Panel** for **Jay Electronics** (local electronics shop).  
+The system must include **ALL features below** (none optional). It should be scalable, secure, responsive, and practical for a real Indian electronics shop.
+
+---
+
+## 🔹 1. Customer Website (Frontend)
+
+### Home Page
+- Banner with Shop Name & Tagline
+- Featured Products (controlled from Admin Panel)
+- Product Categories (Solar, Inverters, Batteries, Headphones, etc.)
+- Contact buttons (WhatsApp, Call, Google Maps)
+
+### Product Listing Page
+- Show all products by category
+- Filters (price, category, brand, rating)
+- Search bar
+- Pagination
+
+### Product Details Page
+- Product Title, Price, Main Image + Gallery
+- Variants (capacity, warranty, size, etc.)
+- Dynamic Specifications Table (auto-generated from Admin attributes)
+- Stock status (In Stock / Low Stock / Out of Stock)
+- Customer Reviews and Ratings
+- **Buy Now → Redirects to WhatsApp with pre-filled message containing product details**
+
+### Contact Page
+- Address + Google Maps
+- Call, WhatsApp, Email buttons
+- Contact Form (save in system + send to admin)
+
+---
+
+## 🔹 2. Admin Panel (Backend Control)
+
+### Product Management
+- Add/Edit/Delete products
+- Add/Edit categories
+- Add **Custom Attributes (Dynamic Fields)** as key-value pairs
+- Add product variants
+- Add multiple images (via external links or upload)
+- Manage stock per product
+- Mark Featured Products
+- Enable/Disable product visibility
+
+### Billing & Invoicing
+- Generate bill with:
+  - Customer Name, Phone, Address
+  - Products with quantity and unit price
+  - Total amount
+  - Tax options: CGST, SGST, IGST, Discount
+  - Payment Status: Paid, Due, Partial
+- Bill actions:
+  - Save in system
+  - Print / PDF download
+  - Send to customer via WhatsApp or Email
+- Bill history with search by name, phone, or date
+
+### Customer Management
+- Add/Edit customer details
+- Purchase history
+- Filter by Paid / Due / Partial
+- Payment reminder option
+
+### Stock & Inventory
+- Track stock levels
+- Auto-decrease stock when billed
+- Manual stock adjustments
+- Alerts for low or out-of-stock
+
+### Reports & Dashboard
+- Sales summary:
+  - Today, Yesterday, Last 7 Days, Last 30 Days, Custom Range
+- Profit reports (based on cost vs selling price)
+- Tax reports (CGST, SGST, IGST totals)
+- Paid vs Due amounts
+- Best-selling products
+- Export reports
+
+### Reviews Management
+- Add/Edit/Delete reviews
+- Approve reviews before publishing
+- Show average ratings per product
+
+### Settings
+- Shop Info (Name, Logo, Address, Phone, Email, GST number)
+- WhatsApp number for order redirection
+- Tax settings (CGST %, SGST %, IGST %)
+- Admin user management (roles: Admin, Staff, Accountant)
+- Backup & Restore system data
+
+---
+
+## 🔹 3. System Features
+- **Dynamic Fields:** Admin can define new product attributes anytime (e.g., Battery = Capacity, Headphone = Driver Size).
+- **Image Handling:** Support both external links (Amazon, Flipkart, official sites) and local uploads.
+- **Multi-User Login:** Role-based access.
+- **WhatsApp Integration:** All “Buy Now” buttons and Bills send directly via WhatsApp.
+- **Responsive Design:** Mobile-friendly layout for both customer site and admin panel.
+- **Security:** Authentication + data protection.
+- **Scalable:** Should handle thousands of products, customers, and bills.
+
+---
+
+## 🔹 4. Deliverables
+- Fully functional Customer Website and Admin Panel
+- Dynamic product attributes
+- WhatsApp-based buying and billing
+- Stock, Sales, Profit, and Tax reports
+- PDF invoice generation with Paid/Due/Partial status
+- Real-world ready, easy to use for shop staff
